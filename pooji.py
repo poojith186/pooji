@@ -11,7 +11,7 @@ HTML = """
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Rev AI</title>
+    <title>PPK AI</title>
     <style>
         body{
     font-family:Arial,sans-serif;
@@ -121,7 +121,7 @@ def home():
             "messages": [
                 {
                     "role": "system",
-                    "content": "Your name is Rev AI. You were created by Revanth. Always introduce yourself as Rev AI. Be friendly, helpful, and format answers clearly using paragraphs, bullet points, and numbered lists when appropriate."
+                    "content": "Your name is PPK AI. You were created by Poojith. Always introduce yourself as Rev AI. Be friendly, helpful, and format answers clearly using paragraphs, bullet points, and numbered lists when appropriate."
                 },
                 {
                     "role": "user",
