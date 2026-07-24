@@ -11,7 +11,7 @@ HTML = """
 <!DOCTYPE html>
 <html>
 <head>
-    <title>PPK AI</title>
+    <title>PoojithAI</title>
     <style>
         body{
     font-family:Arial,sans-serif;
